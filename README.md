@@ -132,6 +132,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [1678-goal-parser-interpretation](https://github.com/Jilanmansuri/Leetcode/tree/master/1678-goal-parser-interpretation) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Jilanmansuri/Leetcode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Jilanmansuri/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2390-removing-stars-from-a-string](https://github.com/Jilanmansuri/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Jilanmansuri/Leetcode/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/Jilanmansuri/Leetcode/tree/master/3794-reverse-string-prefix) |
 ## Greedy
@@ -194,6 +195,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0234-palindrome-linked-list](https://github.com/Jilanmansuri/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/Jilanmansuri/Leetcode/tree/master/0682-baseball-game) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Jilanmansuri/Leetcode/tree/master/1019-next-greater-node-in-linked-list) |
+| [2390-removing-stars-from-a-string](https://github.com/Jilanmansuri/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -248,6 +250,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0054-spiral-matrix](https://github.com/Jilanmansuri/Leetcode/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/Jilanmansuri/Leetcode/tree/master/0682-baseball-game) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Jilanmansuri/Leetcode/tree/master/1389-create-target-array-in-the-given-order) |
+| [2390-removing-stars-from-a-string](https://github.com/Jilanmansuri/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3701-compute-alternating-sum](https://github.com/Jilanmansuri/Leetcode/tree/master/3701-compute-alternating-sum) |
 | [3925-concatenate-array-with-reverse](https://github.com/Jilanmansuri/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Floyd's Cycle Finding Algorithm
