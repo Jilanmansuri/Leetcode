@@ -29,6 +29,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Jilanmansuri/Leetcode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Jilanmansuri/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2574-left-and-right-sum-differences](https://github.com/Jilanmansuri/Leetcode/tree/master/2574-left-and-right-sum-differences) |
+| [2678-number-of-senior-citizens](https://github.com/Jilanmansuri/Leetcode/tree/master/2678-number-of-senior-citizens) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Jilanmansuri/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Jilanmansuri/Leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Jilanmansuri/Leetcode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -137,6 +138,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Jilanmansuri/Leetcode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Jilanmansuri/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2390-removing-stars-from-a-string](https://github.com/Jilanmansuri/Leetcode/tree/master/2390-removing-stars-from-a-string) |
+| [2678-number-of-senior-citizens](https://github.com/Jilanmansuri/Leetcode/tree/master/2678-number-of-senior-citizens) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Jilanmansuri/Leetcode/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/Jilanmansuri/Leetcode/tree/master/3794-reverse-string-prefix) |
 ## Greedy
