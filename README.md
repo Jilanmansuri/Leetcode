@@ -84,6 +84,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | ------- |
 | [0002-add-two-numbers](https://github.com/Jilanmansuri/Leetcode/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Jilanmansuri/Leetcode/tree/master/0048-rotate-image) |
+| [0367-valid-perfect-square](https://github.com/Jilanmansuri/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Jilanmansuri/Leetcode/tree/master/0441-arranging-coins) |
 | [0738-monotone-increasing-digits](https://github.com/Jilanmansuri/Leetcode/tree/master/0738-monotone-increasing-digits) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Jilanmansuri/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -304,6 +305,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Jilanmansuri/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/Jilanmansuri/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Jilanmansuri/Leetcode/tree/master/0441-arranging-coins) |
 ## Manacher
 |  |
