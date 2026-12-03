@@ -310,6 +310,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Jilanmansuri/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Jilanmansuri/Leetcode/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/Jilanmansuri/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/Jilanmansuri/Leetcode/tree/master/0441-arranging-coins) |
 ## Manacher
 |  |
@@ -319,4 +320,8 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Jilanmansuri/Leetcode/tree/master/0075-sort-colors) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/Jilanmansuri/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
