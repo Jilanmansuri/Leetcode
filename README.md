@@ -141,6 +141,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0038-count-and-say](https://github.com/Jilanmansuri/Leetcode/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/Jilanmansuri/Leetcode/tree/master/0058-length-of-last-word) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Jilanmansuri/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
+| [1544-make-the-string-great](https://github.com/Jilanmansuri/Leetcode/tree/master/1544-make-the-string-great) |
 | [1678-goal-parser-interpretation](https://github.com/Jilanmansuri/Leetcode/tree/master/1678-goal-parser-interpretation) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Jilanmansuri/Leetcode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Jilanmansuri/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
@@ -215,6 +216,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0735-asteroid-collision](https://github.com/Jilanmansuri/Leetcode/tree/master/0735-asteroid-collision) |
 | [0946-validate-stack-sequences](https://github.com/Jilanmansuri/Leetcode/tree/master/0946-validate-stack-sequences) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Jilanmansuri/Leetcode/tree/master/1019-next-greater-node-in-linked-list) |
+| [1544-make-the-string-great](https://github.com/Jilanmansuri/Leetcode/tree/master/1544-make-the-string-great) |
 | [2390-removing-stars-from-a-string](https://github.com/Jilanmansuri/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
