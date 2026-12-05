@@ -213,6 +213,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/Jilanmansuri/Leetcode/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/Jilanmansuri/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/Jilanmansuri/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Jilanmansuri/Leetcode/tree/master/0735-asteroid-collision) |
@@ -245,12 +246,14 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [2236-root-equals-sum-of-children](https://github.com/Jilanmansuri/Leetcode/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [2236-root-equals-sum-of-children](https://github.com/Jilanmansuri/Leetcode/tree/master/2236-root-equals-sum-of-children) |
 ## Counting
 |  |
@@ -337,4 +340,5 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
