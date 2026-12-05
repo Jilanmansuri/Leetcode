@@ -27,6 +27,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [1248-count-number-of-nice-subarrays](https://github.com/Jilanmansuri/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Jilanmansuri/Leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Jilanmansuri/Leetcode/tree/master/1389-create-target-array-in-the-given-order) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Jilanmansuri/Leetcode/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1470-shuffle-the-array](https://github.com/Jilanmansuri/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Jilanmansuri/Leetcode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Jilanmansuri/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -202,6 +203,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0349-intersection-of-two-arrays](https://github.com/Jilanmansuri/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Jilanmansuri/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Jilanmansuri/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Jilanmansuri/Leetcode/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/Jilanmansuri/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Jilanmansuri/Leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Jilanmansuri/Leetcode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -239,6 +241,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0088-merge-sorted-array](https://github.com/Jilanmansuri/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Jilanmansuri/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Jilanmansuri/Leetcode/tree/master/0945-minimum-increment-to-make-array-unique) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Jilanmansuri/Leetcode/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Jilanmansuri/Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [3467-transform-array-by-parity](https://github.com/Jilanmansuri/Leetcode/tree/master/3467-transform-array-by-parity) |
 ## Tree
