@@ -250,6 +250,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Jilanmansuri/Leetcode/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
 |  |
@@ -257,6 +258,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Jilanmansuri/Leetcode/tree/master/2236-root-equals-sum-of-children) |
 ## Counting
 |  |
@@ -344,4 +346,8 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
