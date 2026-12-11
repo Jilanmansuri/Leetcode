@@ -84,6 +84,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Jilanmansuri/Leetcode/tree/master/0002-add-two-numbers) |
+| [0013-roman-to-integer](https://github.com/Jilanmansuri/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Jilanmansuri/Leetcode/tree/master/0048-rotate-image) |
 | [0367-valid-perfect-square](https://github.com/Jilanmansuri/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Jilanmansuri/Leetcode/tree/master/0441-arranging-coins) |
@@ -139,6 +140,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Jilanmansuri/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0013-roman-to-integer](https://github.com/Jilanmansuri/Leetcode/tree/master/0013-roman-to-integer) |
 | [0038-count-and-say](https://github.com/Jilanmansuri/Leetcode/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/Jilanmansuri/Leetcode/tree/master/0058-length-of-last-word) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Jilanmansuri/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
@@ -195,6 +197,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Jilanmansuri/Leetcode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Jilanmansuri/Leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Jilanmansuri/Leetcode/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/Jilanmansuri/Leetcode/tree/master/0073-set-matrix-zeroes) |
