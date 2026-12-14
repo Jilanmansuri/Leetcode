@@ -85,6 +85,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Jilanmansuri/Leetcode/tree/master/0002-add-two-numbers) |
+| [0012-integer-to-roman](https://github.com/Jilanmansuri/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Jilanmansuri/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Jilanmansuri/Leetcode/tree/master/0048-rotate-image) |
 | [0367-valid-perfect-square](https://github.com/Jilanmansuri/Leetcode/tree/master/0367-valid-perfect-square) |
@@ -142,6 +143,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Jilanmansuri/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Jilanmansuri/Leetcode/tree/master/0006-zigzag-conversion) |
+| [0012-integer-to-roman](https://github.com/Jilanmansuri/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Jilanmansuri/Leetcode/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Jilanmansuri/Leetcode/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Jilanmansuri/Leetcode/tree/master/0038-count-and-say) |
@@ -202,6 +204,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Jilanmansuri/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Jilanmansuri/Leetcode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Jilanmansuri/Leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Jilanmansuri/Leetcode/tree/master/0037-sudoku-solver) |
