@@ -21,6 +21,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0349-intersection-of-two-arrays](https://github.com/Jilanmansuri/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0682-baseball-game](https://github.com/Jilanmansuri/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Jilanmansuri/Leetcode/tree/master/0735-asteroid-collision) |
+| [0922-sort-array-by-parity-ii](https://github.com/Jilanmansuri/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Jilanmansuri/Leetcode/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0946-validate-stack-sequences](https://github.com/Jilanmansuri/Leetcode/tree/master/0946-validate-stack-sequences) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Jilanmansuri/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -182,6 +183,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0234-palindrome-linked-list](https://github.com/Jilanmansuri/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0349-intersection-of-two-arrays](https://github.com/Jilanmansuri/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/Jilanmansuri/Leetcode/tree/master/0876-middle-of-the-linked-list) |
+| [0922-sort-array-by-parity-ii](https://github.com/Jilanmansuri/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [3794-reverse-string-prefix](https://github.com/Jilanmansuri/Leetcode/tree/master/3794-reverse-string-prefix) |
 ## Recursion
 |  |
@@ -252,6 +254,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0075-sort-colors](https://github.com/Jilanmansuri/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Jilanmansuri/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Jilanmansuri/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0922-sort-array-by-parity-ii](https://github.com/Jilanmansuri/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Jilanmansuri/Leetcode/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Jilanmansuri/Leetcode/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Jilanmansuri/Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
