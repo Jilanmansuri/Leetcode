@@ -7,6 +7,7 @@
  * int guess(int num);
  */
 
+
 class Solution {
 public:
     int guessNumber(int n) {
@@ -25,7 +26,6 @@ public:
                 low = mid + 1;
             }
         }
-
         return -1;
     }
 };
