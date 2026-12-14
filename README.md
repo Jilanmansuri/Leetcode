@@ -255,6 +255,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -263,6 +264,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -318,6 +320,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0100-same-tree) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Jilanmansuri/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Graph Theory
 |  |
@@ -351,6 +354,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Search Tree
