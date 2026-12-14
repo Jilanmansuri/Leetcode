@@ -140,6 +140,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Jilanmansuri/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0006-zigzag-conversion](https://github.com/Jilanmansuri/Leetcode/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/Jilanmansuri/Leetcode/tree/master/0013-roman-to-integer) |
 | [0038-count-and-say](https://github.com/Jilanmansuri/Leetcode/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/Jilanmansuri/Leetcode/tree/master/0058-length-of-last-word) |
