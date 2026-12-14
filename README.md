@@ -142,6 +142,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0005-longest-palindromic-substring](https://github.com/Jilanmansuri/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Jilanmansuri/Leetcode/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/Jilanmansuri/Leetcode/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/Jilanmansuri/Leetcode/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Jilanmansuri/Leetcode/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/Jilanmansuri/Leetcode/tree/master/0058-length-of-last-word) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Jilanmansuri/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
@@ -216,6 +217,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Jilanmansuri/Leetcode/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/Jilanmansuri/Leetcode/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
@@ -354,4 +356,8 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Jilanmansuri/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
