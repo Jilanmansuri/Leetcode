@@ -329,10 +329,12 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0100-same-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Jilanmansuri/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Jilanmansuri/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Graph Theory
 |  |
 | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Jilanmansuri/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Jilanmansuri/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Dynamic Programming
 |  |
@@ -365,6 +367,7 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 | [0100-same-tree](https://github.com/Jilanmansuri/Leetcode/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jilanmansuri/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Jilanmansuri/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -373,4 +376,8 @@ A collection of my LeetCode problem solutions and submissions to track my coding
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Jilanmansuri/Leetcode/tree/master/0020-valid-parentheses) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Jilanmansuri/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
